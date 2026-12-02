@@ -1,0 +1,787 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": [
+      "hi",
+      "hello",
+      "hey",
+      "good morning",
+      "good evening",
+      "good afternoon",
+      "what's up",
+      "howdy"
+    ],
+    "response": "Hello! Welcome to the University Assistant Bot. How can I help you today?"
+  },
+  {
+    "tag": "fees",
+    "patterns": [
+      "what is the fee",
+      "how much is tuition",
+      "fee structure",
+      "fee details",
+      "how much fees",
+      "semester fee",
+      "annual fee",
+      "college fees"
+    ],
+    "response": "Annual tuition fee: Rs.45,000 | Semester fee: Rs.22,500 | Lab fee: Rs.5,000/year. For exact fee challan, visit the Accounts Office (Block A, Room 101)."
+  },
+  {
+    "tag": "exam",
+    "patterns": [
+      "exam schedule",
+      "when are exams",
+      "exam date",
+      "exam timetable",
+      "when is exam",
+      "exam time",
+      "end semester exam",
+      "exam start"
+    ],
+    "response": "End Semester Exams begin from 10th December 2024. Internal exams are held in October. Timetable is posted on the college notice board and the student portal."
+  },
+  {
+    "tag": "library",
+    "patterns": [
+      "library timing",
+      "when does library open",
+      "library hours",
+      "library time",
+      "library open",
+      "library close",
+      "library schedule"
+    ],
+    "response": "Library Hours: Monday to Saturday — 8:00 AM to 8:00 PM. Closed on Sundays and public holidays. You can borrow up to 3 books for 14 days."
+  },
+  {
+    "tag": "hostel",
+    "patterns": [
+      "hostel facilities",
+      "hostel fee",
+      "hostel available",
+      "hostel admission",
+      "is hostel available",
+      "hostel room",
+      "hostel rules"
+    ],
+    "response": "Separate hostels for boys and girls are available on campus. Annual hostel fee: Rs.60,000 (includes mess). Contact the Hostel Warden at hostel@university.edu."
+  },
+  {
+    "tag": "admission",
+    "patterns": [
+      "admission process",
+      "how to take admission",
+      "admission criteria",
+      "eligibility for admission",
+      "admission procedure",
+      "how to apply",
+      "admission form"
+    ],
+    "response": "Admissions are based on entrance scores and merit. Apply online at admissions.university.edu. Last date: 30th June. Required docs: 10th/12th marksheet, ID proof, passport photo."
+  },
+  {
+    "tag": "holidays",
+    "patterns": [
+      "holiday list",
+      "when is holiday",
+      "college holidays",
+      "upcoming holidays",
+      "holiday schedule",
+      "holiday calendar"
+    ],
+    "response": "Major holidays: Diwali (1-5 Nov), Christmas (25 Dec), Republic Day (26 Jan), Holi (25 Mar), Eid (as per calendar). Full list available on the university website."
+  },
+  {
+    "tag": "departments",
+    "patterns": [
+      "which departments",
+      "list of departments",
+      "available courses",
+      "what courses",
+      "branches available",
+      "which branch",
+      "what programs"
+    ],
+    "response": "Available Departments: Computer Engineering, Mechanical Engineering, Civil Engineering, Electronics & TC, Information Technology, MBA. Both UG (4 years) and PG (2 years) programs are offered."
+  },
+  {
+    "tag": "principal",
+    "patterns": [
+      "who is principal",
+      "principal name",
+      "contact principal",
+      "principal details",
+      "hod",
+      "head of department"
+    ],
+    "response": "Principal: Dr. A.K. Sharma | Office: Block A, Room 001 | Hours: 10 AM - 1 PM (Mon-Fri) | Email: principal@university.edu | Phone: +91-1234567890"
+  },
+  {
+    "tag": "result",
+    "patterns": [
+      "result declared",
+      "when is result",
+      "how to check result",
+      "result out",
+      "semester result",
+      "marks",
+      "grade card"
+    ],
+    "response": "Results are declared within 30 days after exams end. Check at: results.university.edu using your Enrollment Number and Date of Birth. Grade cards are issued from the Exam Office."
+  },
+  {
+    "tag": "attendance",
+    "patterns": [
+      "attendance criteria",
+      "minimum attendance",
+      "attendance required",
+      "how much attendance needed",
+      "attendance percentage",
+      "attendance shortage"
+    ],
+    "response": "Minimum 75% attendance is mandatory to sit in end semester exams. Check your attendance on the Student Portal. Attendance below 65% leads to detention."
+  },
+  {
+    "tag": "scholarship",
+    "patterns": [
+      "scholarship available",
+      "any scholarship",
+      "financial aid",
+      "scholarship eligibility",
+      "how to get scholarship",
+      "scholarship form"
+    ],
+    "response": "Merit scholarships (top 10% students) and need-based scholarships are available. Apply before 31st July. Contact: scholarship@university.edu or visit Room 204, Block B."
+  },
+  {
+    "tag": "timetable",
+    "patterns": [
+      "class timetable",
+      "lecture schedule",
+      "when are classes",
+      "class timing",
+      "lecture timing",
+      "class schedule"
+    ],
+    "response": "Classes run Monday to Saturday, 9:00 AM to 5:00 PM. Each lecture is 1 hour. Timetable is pinned on department notice boards and the Student Portal every semester."
+  },
+  {
+    "tag": "college_timing",
+    "patterns": [
+      "college timing",
+      "college timings",
+      "college open time",
+      "college close time",
+      "what time does college open",
+      "what time does college close",
+      "college hours",
+      "campus timing",
+      "campus hours",
+      "college start time",
+      "college end time"
+    ],
+    "response": "University operates from Monday to Saturday, 8:30 AM to 6:00 PM. Administrative offices function from 9:00 AM to 5:00 PM. The campus remains closed on Sundays and public holidays."
+  },
+  {
+    "tag": "contact",
+    "patterns": [
+      "college contact",
+      "phone number",
+      "how to contact",
+      "college address",
+      "college number",
+      "helpline",
+      "email"
+    ],
+    "response": "Helpline: +91-1234567890 | Email: info@university.edu | Address: 123 University Road, Pune - 411001 | Website: www.university.edu | Office Hours: 9 AM - 5 PM"
+  },
+  {
+    "tag": "canteen",
+    "patterns": [
+      "canteen timing",
+      "canteen menu",
+      "food available",
+      "mess timing",
+      "cafeteria",
+      "canteen open",
+      "weekly menu",
+      "weekly mess menu"
+    ],
+    "response": "🍽️ **WEEKLY MESS MENU**\n\n**Monday:** Dal Makhani, Paneer Butter Masala, Jeera Rice, Roti, Salad\n**Tuesday:** Chicken Curry, Veg Biryani, Raita, Naan\n**Wednesday:** Rajma, Aloo Gobi, Pulao, Papad\n**Thursday:** Fish Fry, Dal Tadka, Paratha, Curd\n**Friday:** Chole Bhature, Mix Veg, Rice, Pickle\n**Saturday:** Pasta, Grilled Sandwich, Cold Drink (Special)\n**Sunday:** Biryani Feast + Ice Cream!\n\n*Breakfast:* Poha/Idli/Paratha + Tea/Coffee\n*Lunch/Dinner:* 4 Rotis + Dal + Sabji + Rice + Salad\n\nMonthly Mess Fee: ₹3,500 | Veg/Non-Veg options available."
+  },
+  {
+    "tag": "mess_menu",
+    "patterns": [
+      "mess menu",
+      "today menu",
+      "what is in menu",
+      "mess food menu",
+      "lunch menu",
+      "dinner menu",
+      "food menu",
+      "menu card",
+      "mess food today",
+      "what is for lunch",
+      "what is for dinner",
+      "today's menu",
+      "menu for today",
+      "mess food",
+      "breakfast",
+      "lunch",
+      "dinner"
+    ],
+    "response": "🍽️ **TODAY'S MESS MENU** (15th Dec 2024)\n\n**Breakfast (8-9 AM):** Poha + Upma + Tea/Coffee\n**Lunch (1-2 PM):** Dal Makhani, Paneer Tikka Masala, Jeera Rice, 4 Rotis, Salad, Curd\n**Evening Snacks (4-5 PM):** Samosa + Bread Pakoda + Cold Drink\n**Dinner (7:30-8:30 PM):** Chicken Biryani, Veg Raita, Papad, Sweet\n\n**Weekly Specials:**\n• Mon: Rajma-Chawal\n• Wed: Pasta Day\n• Fri: Chole Bhature\n• Sun: Biryani + Ice Cream\n\n💰 Mess Fee: ₹3,500/month | Change veg/non-veg preference at Mess Office."
+  },
+  {
+    "tag": "sports",
+    "patterns": [
+      "sports facilities",
+      "gym available",
+      "playground",
+      "sports complex",
+      "indoor games",
+      "outdoor sports"
+    ],
+    "response": "Facilities include: Cricket Ground, Basketball Court, Volleyball Court, Badminton Hall, Table Tennis, and a Gymnasium. Sports fee: Rs.1,000/year."
+  },
+  {
+    "tag": "wifi",
+    "patterns": [
+      "wifi available",
+      "internet access",
+      "campus wifi",
+      "internet facility",
+      "wifi password",
+      "network"
+    ],
+    "response": "Free Wi-Fi is available across campus (library, classrooms, hostel). Connect to 'UniNet' and log in with your student ID and portal password."
+  },
+  {
+    "tag": "placement",
+    "patterns": [
+      "placement details",
+      "job placement",
+      "campus recruitment",
+      "placement record",
+      "companies visiting"
+    ],
+    "response": "Placement Cell coordinates campus recruitment. Top recruiters: TCS, Infosys, Wipro, L&T. Average package: Rs.4.5 LPA. Contact: placement@university.edu"
+  },
+  {
+    "tag": "goodbye",
+    "patterns": [
+      "bye",
+      "goodbye",
+      "see you",
+      "thanks bye",
+      "thank you",
+      "thanks",
+      "ok bye",
+      "quit",
+      "exit"
+    ],
+    "response": "Goodbye! Feel free to ask anytime. Have a great day!"
+  },
+  {
+    "tag": "help",
+    "patterns": [
+      "help",
+      "what can you do",
+      "what do you know",
+      "topics",
+      "menu",
+      "options",
+      "list of queries"
+    ],
+    "response": "I can help you with:\n\n📚 ACADEMICS\n  - Courses & Departments\n  - PhD & Research Programs\n  - Exam Schedule & Results\n  - Syllabus & Timetable\n  - Distance Education\n\n💰 FEES & SCHOLARSHIPS\n  - Fee Structure\n  - Merit & Government Scholarships\n  - Education Loans\n\n🏠 CAMPUS LIFE\n  - Hostel Accommodation\n  - Library & Digital Resources\n  - Canteen & Cafeteria\n  - Sports & Gym\n  - Wi-Fi & IT Services\n\n🚀 CAREER\n  - Placements & Internships\n  - Training & Aptitude Prep\n  - Startup Cell & Incubation\n  - Industry Partnerships\n\n🌍 INTERNATIONAL\n  - International Admissions\n  - Study Abroad Programs\n  - Exchange Programs\n\n📋 ADMINISTRATION\n  - Admission Process\n  - Degree Certificates\n  - Examination Controller\n  - Student Council\n  - Grievance Cell\n\n🏥 FACILITIES\n  - Medical & Hospital\n  - Campus Security\n  - Transport Services\n  - Banking & ATMs\n\n👥 CONNECT\n  - Alumni Network\n  - Contact Details\n  - Faculty Recruitment\n\nJust type your question!"
+  },
+  {
+    "tag": "transport",
+    "patterns": [
+      "bus service",
+      "transport facility",
+      "college bus",
+      "shuttle",
+      "van timing",
+      "how to reach college",
+      "transport fee"
+    ],
+    "response": "University shuttle buses run from Pune Station and city areas. Morning: 8 AM, Evening: 5 PM. Monthly pass: Rs.1,200. Routes posted at main gate."
+  },
+  {
+    "tag": "medical",
+    "patterns": [
+      "medical facility",
+      "health center",
+      "doctor available",
+      "clinic timing",
+      "medical room",
+      "first aid",
+      "hospital"
+    ],
+    "response": "On-campus Health Center: 9 AM - 4 PM (Mon-Sat). Doctor visit: Tue/Thu. Emergency: Call 108 or campus ambulance at ext. 200. Free basic consultation."
+  },
+  {
+    "tag": "syllabus",
+    "patterns": [
+      "syllabus",
+      "course syllabus",
+      "subject list",
+      "semester syllabus",
+      "where to find syllabus",
+      "curriculum"
+    ],
+    "response": "Semester syllabus available on Student Portal and department notice boards. Download PDF from academics.university.edu/syllabus. Updated every semester."
+  },
+  {
+    "tag": "faculty",
+    "patterns": [
+      "faculty list",
+      "teacher details",
+      "professor name",
+      "who is my teacher",
+      "faculty contact",
+      "lecturer"
+    ],
+    "response": "Faculty list available on university website (faculty.university.edu) and department offices. Contact HOD for specific teacher details."
+  },
+  {
+    "tag": "idcard",
+    "patterns": [
+      "id card",
+      "student id",
+      "identity card",
+      "id card issue",
+      "lost id card",
+      "id card duplicate"
+    ],
+    "response": "Student ID cards issued during orientation. Duplicate: Rs.200 at Admin Office with FIR copy. Valid for 4 years."
+  },
+  {
+    "tag": "events",
+    "patterns": [
+      "college events",
+      "fest",
+      "cultural fest",
+      "seminars",
+      "workshop",
+      "annual day"
+    ],
+    "response": "Upcoming: TechFest (Feb), Cultural Fest (Mar), Annual Gathering (Dec). Check notice board and events portal for registrations."
+  },
+  {
+    "tag": "labs",
+    "patterns": [
+      "lab timing",
+      "computer lab",
+      "lab schedule",
+      "lab booking",
+      "lab access",
+      "practical lab"
+    ],
+    "response": "Labs open 9 AM - 5 PM. Booking via lab-in-charge. Computer Lab: 50 systems with internet. Safety gear mandatory in workshop labs."
+  },
+  {
+    "tag": "uniform",
+    "patterns": [
+      "uniform required",
+      "dress code",
+      "what to wear",
+      "formal dress",
+      "uniform policy"
+    ],
+    "response": "Formal uniform compulsory Mon-Thu. Boys: White shirt + black trousers. Girls: Salwar/Saree. ID card must be worn daily. No casuals."
+  },
+  {
+    "tag": "rules",
+    "patterns": [
+      "college rules",
+      "disciplinary rules",
+      "code of conduct",
+      "what not to do",
+      "prohibited"
+    ],
+    "response": "No smoking, ragging, mobiles in class. Maintain 75% attendance. Respect faculty & property. Full rules in student handbook."
+  },
+  {
+    "tag": "grievance",
+    "patterns": [
+      "grievance cell",
+      "complaint",
+      "how to complain",
+      "harassment",
+      "problem",
+      "report issue"
+    ],
+    "response": "Grievance Cell: Room 305, Block C. Email: grievance@university.edu. Anonymous complaints accepted. Resolution within 7 days."
+  },
+  {
+    "tag": "anti_ragging",
+    "patterns": [
+      "ragging",
+      "anti ragging",
+      "report ragging",
+      "ragging rules",
+      "ragging complaint"
+    ],
+    "response": "Ragging is strictly prohibited. Anti-Ragging Helpline: 1800-180-5522. Contact: anti-ragging@university.edu or report to the Anti-Ragging Squad in Room 102."
+  },
+  {
+    "tag": "internship",
+    "patterns": [
+      "internship",
+      "internship opportunities",
+      "summer internship",
+      "internship program",
+      "industrial training",
+      "how to get internship"
+    ],
+    "response": "Internships are coordinated by the Training & Placement Cell. Students are encouraged to apply for internships between 4th and 6th semesters. Contact placement@university.edu for current openings."
+  },
+  {
+    "tag": "alumni",
+    "patterns": [
+      "alumni association",
+      "old students",
+      "alumni meet",
+      "alumni registration"
+    ],
+    "response": "Our Alumni Association connects graduates with current students. Register at alumni.university.edu. Annual Alumni Meet is held every December."
+  },
+  {
+    "tag": "campuses",
+    "patterns": [
+      "how many campuses",
+      "university campuses",
+      "campus locations",
+      "main campus",
+      "branch campuses",
+      "campus address",
+      "different campuses"
+    ],
+    "response": "We have 3 campuses: Main Campus (City Center), East Campus (Engineering & Tech), and South Campus (Medical & Research). Shuttle services run between campuses every 30 minutes from 7 AM to 8 PM."
+  },
+  {
+    "tag": "phd_research",
+    "patterns": [
+      "phd admission",
+      "doctoral program",
+      "research programs",
+      "phd eligibility",
+      "how to apply for phd",
+      "research fellowship",
+      "phd entrance exam",
+      "mphil",
+      "doctorate"
+    ],
+    "response": "PhD programs are offered in all disciplines. Eligibility: Master's degree with 55% minimum. UGC-NET/JRF qualified candidates get preference. Applications open in Jan & July. Research fellowships up to Rs.35,000/month available. Contact: research@university.edu"
+  },
+  {
+    "tag": "international_students",
+    "patterns": [
+      "international students",
+      "foreign students",
+      "study in india",
+      "nri admission",
+      "overseas students",
+      "visa assistance",
+      "international admission",
+      "foreign admission"
+    ],
+    "response": "International students from over 25 countries are welcome! Admission through International Affairs Office. Scholarships available under ICCR scheme. Visa assistance, airport pickup, and international hostel provided. Email: international@university.edu"
+  },
+  {
+    "tag": "accreditation",
+    "patterns": [
+      "accreditation",
+      "naac grade",
+      "nba accreditation",
+      "university ranking",
+      "is university recognized",
+      "ugc approved",
+      "aicte approval",
+      "university status"
+    ],
+    "response": "NAAC 'A+' Grade (CGPA 3.51/4.00) | NBA accredited for all engineering programs | Recognized by UGC, AICTE, AIU | NIRF Rank: 47 (University Category) | Established under State Government Act, 2005."
+  },
+  {
+    "tag": "distance_education",
+    "patterns": [
+      "distance learning",
+      "correspondence course",
+      "online degree",
+      "distance education",
+      "open university",
+      "part time course",
+      "evening classes"
+    ],
+    "response": "Directorate of Distance Education offers UG, PG, and diploma programs. Study materials delivered online. Exams held at 50+ centers across the state. Contact: dde@university.edu | Website: dde.university.edu"
+  },
+  {
+    "tag": "research_centers",
+    "patterns": [
+      "research centers",
+      "research labs",
+      "centers of excellence",
+      "research facilities",
+      "laboratories",
+      "advanced research"
+    ],
+    "response": "Our research centers include: Center for Nanotechnology, Advanced Computing Lab, Bio-Innovation Hub, Energy Research Center, and Social Science Research Institute. Industry collaboration projects available for research scholars."
+  },
+  {
+    "tag": "examination_controller",
+    "patterns": [
+      "controller of examination",
+      "examination office",
+      "coe office",
+      "exam branch",
+      "exam form",
+      "reevaluation",
+      "revaluation",
+      "backlog exam",
+      "supplementary exam"
+    ],
+    "response": "Office of Controller of Examination (COE): Handles exam forms, hall tickets, results, revaluation, and degree certificates. Timing: 10 AM - 4 PM (Mon-Fri). Revaluation results declared within 30 days. Contact: coe@university.edu"
+  },
+  {
+    "tag": "degree_certificate",
+    "patterns": [
+      "degree certificate",
+      "convocation",
+      "degree distribution",
+      "when will i get degree",
+      "provisional degree",
+      "degree certificate status",
+      "duplicate degree"
+    ],
+    "response": "Degree certificates are issued at the Annual Convocation (held in March). Provisional degree available within 60 days of result declaration. Duplicate degree: Rs.2,000 + affidavit. Contact Examination Branch for status."
+  },
+  {
+    "tag": "faculty_recruitment",
+    "patterns": [
+      "faculty recruitment",
+      "teaching job",
+      "professor vacancy",
+      "apply for teaching post",
+      "academic job",
+      "lecturer vacancy",
+      "assistant professor recruitment"
+    ],
+    "response": "Faculty recruitment notifications are published in January and July. Eligibility as per UGC norms. Apply online at recruitment.university.edu. Current openings: Assistant Professors (all departments), Associate Professors (selected depts)."
+  },
+  {
+    "tag": "student_council",
+    "patterns": [
+      "student council",
+      "student union",
+      "student body",
+      "elections",
+      "student representative",
+      "student committee",
+      "student leadership"
+    ],
+    "response": "The University Student Council represents student interests. Elections held annually in August. Positions: President, General Secretary, Cultural Secretary, Sports Secretary, and Department Representatives. Contact: studentcouncil@university.edu"
+  },
+  {
+    "tag": "alumni_network",
+    "patterns": [
+      "alumni network",
+      "alumni card",
+      "alumni benefits"
+    ],
+    "response": "Alumni Association has 50,000+ members worldwide. Benefits: Library access, gym access, alumni ID card, networking events, mentorship programs. Register at alumni.university.edu. Annual Global Alumni Meet in December."
+  },
+  {
+    "tag": "industry_partnership",
+    "patterns": [
+      "industry partnership",
+      "corporate relations",
+      "mou with companies",
+      "industry collaboration",
+      "corporate training",
+      "industry projects"
+    ],
+    "response": "Corporate Relations Office handles MoUs with 100+ companies including Microsoft, Amazon, Bosch, and L&T. Industry-sponsored labs, guest lectures, live projects, and corporate training programs available for students."
+  },
+  {
+    "tag": "startup_cell",
+    "patterns": [
+      "startup cell",
+      "entrepreneurship",
+      "incubation center",
+      "startup support",
+      "business incubator",
+      "funding for startup",
+      "e cell"
+    ],
+    "response": "Innovation & Incubation Center supports student startups with: Seed funding up to Rs.10 Lakhs, mentorship, co-working space, legal/IP support, and investor connects. Currently incubating 25 startups. Apply with your business plan."
+  },
+  {
+    "tag": "scholarship_government",
+    "patterns": [
+      "government scholarship",
+      "state scholarship",
+      "national scholarship",
+      "post matric scholarship",
+      "sc st scholarship",
+      "obc scholarship",
+      "minority scholarship"
+    ],
+    "response": "Government scholarships available: Post-Matric (SC/ST/OBC), National Merit Scholarship, Minority Scholarship, and State Government Schemes. Apply through National Scholarship Portal (NSP). Last date: 31st August. Contact: scholarship@university.edu"
+  },
+  {
+    "tag": "study_abroad",
+    "patterns": [
+      "study abroad",
+      "exchange program",
+      "foreign university",
+      "semester abroad",
+      "student exchange",
+      "international exchange",
+      "study in usa",
+      "study in europe"
+    ],
+    "response": "International Exchange Programs with 45+ partner universities in USA, UK, Germany, France, Japan, and Australia. Semester Abroad, Summer School, and Dual Degree options available. Eligibility: Minimum 7.0 CGPA. Contact: international@university.edu"
+  },
+  {
+    "tag": "hostel_accommodation",
+    "patterns": [
+      "hostel allocation",
+      "hostel application",
+      "hostel list",
+      "girls hostel",
+      "boys hostel",
+      "pg accommodation",
+      "off campus housing"
+    ],
+    "response": "15 hostels (8 boys, 7 girls) with 8,000+ capacity. Application opens in May-June. Allotment based on merit and distance. Monthly fees: Rs.8,000 - Rs.15,000 (including mess). Private PG options also available near campus."
+  },
+  {
+    "tag": "banking_facility",
+    "patterns": [
+      "bank on campus",
+      "atm facility",
+      "bank branch",
+      "education loan",
+      "student loan",
+      "banking services"
+    ],
+    "response": "SBI and HDFC Bank branches on Main Campus with ATMs. Education loans available through SBI (up to Rs.20 Lakhs with 7.5% interest). Loan facilitation provided by Finance Office. Contact: finance@university.edu"
+  },
+  {
+    "tag": "training_placement",
+    "patterns": [
+      "training and placement",
+      "placement cell",
+      "campus placement",
+      "pre placement talk",
+      "placement statistics",
+      "average package"
+    ],
+    "response": "Training & Placement Cell (TPC) coordinates campus recruitment. 400+ companies visit annually. Highest Package: Rs.38 LPA | Average Package: Rs.6.2 LPA | Internship opportunities for 2nd/3rd year students. Pre-placement training includes aptitude, soft skills, and mock interviews."
+  },
+  {
+    "tag": "auditorium_booking",
+    "patterns": [
+      "auditorium booking",
+      "seminar hall booking",
+      "venue booking",
+      "conference hall",
+      "event venue",
+      "how to book hall"
+    ],
+    "response": "Central Auditorium (1,000 seats), Seminar Complex (5 halls), and Open Air Theatre available for events. Booking through Dean of Student Welfare with 15 days prior notice. Charges: Students - Free, External - Rs.10,000/day."
+  },
+  {
+    "tag": "safety_security",
+    "patterns": [
+      "campus security",
+      "security guard",
+      "cctv camera",
+      "women safety",
+      "safety measures",
+      "helpline number",
+      "emergency number"
+    ],
+    "response": "24/7 security with 100+ CCTV cameras across campus. Women's Helpline: 1800-123-4567 | Security Control Room: Ext. 100 | Emergency response within 5 minutes. Anti-Harassment Committee available for complaints."
+  },
+  {
+    "tag": "medical_hospital",
+    "patterns": [
+      "university hospital",
+      "medical college hospital",
+      "health insurance",
+      "student medical insurance",
+      "emergency medical",
+      "ambulance"
+    ],
+    "response": "University Teaching Hospital with 500 beds located on South Campus. 24/7 emergency services and ambulance. Mandatory student health insurance: Rs.1,500/year (coverage up to Rs.2 Lakhs). OPD timings: 9 AM - 5 PM."
+  },
+  {
+    "tag": "sports_achievements",
+    "patterns": [
+      "sports achievements",
+      "university sports",
+      "national level sports",
+      "sports scholarships",
+      "sports quota",
+      "athletes"
+    ],
+    "response": "Our sports teams have won 25+ University Nationals titles. Sports scholarships for national-level athletes. Facilities: Olympic-size swimming pool, synthetic track, indoor stadium, tennis courts. Sports quota available for admissions."
+  },
+  {
+    "tag": "library_digital",
+    "patterns": [
+      "digital library",
+      "e library",
+      "online journals",
+      "e resources",
+      "digital resources",
+      "remote access library"
+    ],
+    "response": "Digital Library provides 24/7 remote access to 50,000+ e-journals, 2 million e-books, and databases (IEEE, Springer, JSTOR, ScienceDirect). Access via library portal using student ID. NLIST membership included."
+  },
+  {
+    "tag": "campus_recruitment_training",
+    "patterns": [
+      "crt",
+      "campus recruitment training",
+      "aptitude training",
+      "soft skills training",
+      "communication skills",
+      "interview preparation"
+    ],
+    "response": "Free Campus Recruitment Training (CRT) for final year students: Aptitude, Reasoning, Verbal Ability, Group Discussions, and Mock Interviews. Conducted by Training & Placement Cell with industry experts. Sessions every Saturday."
+  },
+  {
+    "tag": "fee_structure",
+    "patterns": [
+      "fee structure all courses",
+      "course wise fees",
+      "tuition fees per semester",
+      "hostel fees separate",
+      "total fees",
+      "fees for engineering",
+      "fees for mba",
+      "fees for mca",
+      "engineering fee structure",
+      "mba fee structure",
+      "mca fee structure"
+    ],
+    "response": "Course-wise fee structure available on university website: Engineering: Rs.55,000/sem | MBA: Rs.75,000/sem | MCA: Rs.45,000/sem | B.Sc: Rs.25,000/sem | BA: Rs.15,000/sem. Hostel fees extra (Rs.40,000-75,000/year). Scholarships available."
+  },
+  {
+    "tag": "admission_helpline",
+    "patterns": [
+      "admission helpline",
+      "admission query",
+      "admission help",
+      "admission support",
+      "admission counselor",
+      "talk to counselor"
+    ],
+    "response": "Admission Helpline: +91-9876543210 | Email: admission@university.edu | Live chat available on website 10 AM - 6 PM. Walk-in counseling at Admission Office, Main Campus (Monday-Saturday)."
+  }
+]

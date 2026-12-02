@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+venv/
+venv_web/
+venv_web_new/
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
